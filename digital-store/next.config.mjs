@@ -10,6 +10,7 @@ const basePath = process.env.BASE_PATH || '';
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   reactStrictMode: true,
+  trailingSlash: true,
   ...(isStatic ? { output: 'export' } : {}),
   basePath,
   assetPrefix: basePath || undefined,
